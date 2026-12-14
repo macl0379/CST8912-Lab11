@@ -46,3 +46,7 @@ When you build a cloud infrastructure, you might have anywhere from a small to m
 
 ![LAW](screenshots/law%20settings.png "LAW")
 *Figure: LAW*
+
+![Azure Data Factory diagnostic settings](screenshots/data%20factory%20diagnostic%20settings.png "LAW")
+*Figure: LAW*
+
