@@ -48,5 +48,8 @@ When you build a cloud infrastructure, you might have anywhere from a small to m
 *Figure: LAW*
 
 ![Azure Data Factory diagnostic settings](screenshots/data%20factory%20diagnostic%20settings.png "LAW")
-*Figure: LAW*
+*Figure: Azure Data Factory diagnostic settings*
+
+![law log solution](screenshots/law%20pipeline%20runs%20by%20status.png "law log solution")
+*Figure: law log solution*
 
